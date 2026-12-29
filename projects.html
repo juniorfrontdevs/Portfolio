@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Olumolade_Victor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page projects-page">
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html#home">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html" class="is-active">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section project-hero">
+        <div class="project-copy">
+          <h1>Things I’ve made trying to put my dent in the universe.</h1>
+          <p>
+            Currently under construction, ElevateGlobalMarkets is a cryptocurrency investment 
+            interface I set out to rebuild from scratch in my own code. Taken on as a personal 
+            challenge to test my frontend development skills against an existing design, this 
+            practice project helps me keep my coding knowledge sharp while learning new ways to 
+            craft clean, responsive user experiences.
+          </p>
+        </div>
+
+        <aside class="project-preview">
+          <a href="https://juniorfrontdevs.github.io/elevateglobal" target="_blank" rel="noopener noreferrer">
+            <img src="assets/project-elevate.jpg" alt="ElevateGlobalMarkets website preview" />
+          </a>
+        </aside>
+      </section>
+
+      <section class="section modeling-excerpts">
+        <div class="section-heading">
+          <h2>Red Cross Society Volunteer</h2>
+          <p>
+            Giving back to the community is close to my heart. As a volunteer with the Nigerian Red Cross Society, I actively participate in humanitarian outreach, first-aid support, health awareness campaigns, and community relief efforts—bringing compassion, teamwork, and quick action where it matters most.
+          </p>
+        </div>
+
+        <div class="marquee" aria-label="Red Cross Society volunteer photo gallery">
+          <div class="marquee-track">
+            <!-- First set of images -->
+            <figure>
+              <img src="assets/redcross-1.jpg" alt="Red Cross Society community outreach" loading="lazy" />
+            </figure>
+            <figure>
+              <img src="assets/redcross-2.jpg" alt="Red Cross Society volunteer team in action" loading="lazy" />
+            </figure>
+            <figure>
+              <img src="assets/redcross-3.jpg" alt="First aid and health awareness campaign" loading="lazy" />
+            </figure>
+            <figure>
+              <img src="assets/redcross-4.jpg" alt="Humanitarian relief support" loading="lazy" />
+            </figure>
+            <figure>
+              <img src="assets/redcross-5.jpg" alt="Red Cross volunteer event" loading="lazy" />
+            </figure>
+
+            <!-- Duplicated set for seamless infinite scrolling -->
+            <figure aria-hidden="true">
+              <img src="assets/redcross-1.jpg" alt="" loading="lazy" />
+            </figure>
+            <figure aria-hidden="true">
+              <img src="assets/redcross-2.jpg" alt="" loading="lazy" />
+            </figure>
+            <figure aria-hidden="true">
+              <img src="assets/redcross-3.jpg" alt="" loading="lazy" />
+            </figure>
+            <figure aria-hidden="true">
+              <img src="assets/redcross-4.jpg" alt="" loading="lazy" />
+            </figure>
+            <figure aria-hidden="true">
+              <img src="assets/redcross-5.jpg" alt="" loading="lazy" />
+            </figure>
+          </div>
+        </div><!-- End of .marquee -->
+      </section><!-- End of Red Cross section -->
+
+      <section class="section cv-section" id="resume">
+        <div class="cv-cta">
+          <span class="eyebrow">Curriculum Vitae</span>
+          <h2>Want the full picture?</h2>
+          <p>
+            Take a closer look at my experience as a Contact Center Agent, my Frontend Development work, 
+            and my community volunteering, and my professional achievements. Grab a copy of my resume below.
+          </p>
+          <button class="cv-open-button" type="button" data-open-cv>View &amp; Download CV</button>
+        </div>
+
+        <div class="cv-modal" data-cv-modal aria-hidden="true">
+          <div class="cv-box" role="dialog" aria-modal="true" aria-labelledby="cvModalTitle">
+            <button class="cv-close" type="button" data-close-cv aria-label="Close CV modal">&times;</button>
+            <h3 id="cvModalTitle">My CV</h3>
+            <p class="cv-note">Download my updated resume in PDF format or copy my email for direct inquiries.</p>
+
+            <div class="cv-option">
+              <div>
+                <strong>Curriculum Vitae (PDF)</strong>
+                <code id="cvFileLabel">Olumolade_Victor_CV.pdf</code>
+              </div>
+              <a href="assets/Olumolade_Victor_CV.pdf" download="Olumolade_Victor_CV.pdf" class="cv-action-button" data-download-cv>Download</a>
+            </div>
+
+            <div class="cv-option">
+              <div>
+                <strong>Direct Email for Inquiries</strong>
+                <code id="directEmail">victorolumolade@gmail.com</code>
+              </div>
+              <button type="button" class="cv-action-button" data-copy-target="directEmail">Copy</button>
+            </div>
+
+            <button class="cv-done-button" type="button" data-done-cv>Done</button>
+          </div>
+        </div>
+
+        <div class="toast-message" data-toast role="status" aria-live="polite">
+          Thank you for downloading my CV!
+        </div>
+      </section>
+
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="footer-inner">
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="index.html#home">Home</a>
+          <a href="about.html">About</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <p class="copyright">@2026 Olumolade_Victor. All rights Reserved.</p>
+      </div>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
